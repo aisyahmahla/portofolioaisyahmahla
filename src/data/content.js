@@ -194,7 +194,7 @@ export const gallery = [
     title: "Registration & Merchandise Team — GDG Cloud DevFest Bandung 2026",
     role: "Registration & Merchandise Team",
     description:
-      "Part of the registration and merchandise team at GDG Cloud DevFest Bandung 2026, welcoming attendees at the registration desk and handling merchandise distribution.",
+      "Part of the registration and merchandise team at GDG Cloud DevFest Bandung 2026 on 28 November 2026, welcoming attendees at the registration desk and handling merchandise distribution.",
     image: event11Photo,
   },
   {
@@ -202,7 +202,7 @@ export const gallery = [
     title: "Crowd Control — Bandung Fair 2026",
     role: "Crowd Control",
     description:
-      "Served as crowd control volunteer at Bandung Fair 2026, keeping visitor flow orderly and guiding attendees around the venue.",
+      "Served as crowd control volunteer at Bandung Fair 2026 on 20–22 November 2026, keeping visitor flow orderly and guiding attendees around the venue.",
     image: event12Photo,
   },
 ];

@@ -29,7 +29,7 @@ export const cvWork = [
   {
     title: "GDG Cloud DevFest Bandung 2026",
     role: "Registration & Merchandise Team",
-    period: "",
+    period: "28 November 2026",
     bullets: [
       "Welcomed attendees and handled registration at the registration desk.",
       "Managed merchandise distribution to participants.",
@@ -38,7 +38,7 @@ export const cvWork = [
   {
     title: "Bandung Fair 2026",
     role: "Crowd Control",
-    period: "",
+    period: "20-22 November 2026",
     bullets: [
       "Kept visitor flow orderly and guided attendees around the venue.",
     ],
