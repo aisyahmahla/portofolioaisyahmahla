@@ -14,6 +14,8 @@ import event7Photo from "../assets/event7-bunda-cerdas-academy.jpeg";
 import event8Photo from "../assets/event8-hjkb-216.jpeg";
 import event9Photo from "../assets/event9-finexpo-2026.jpeg";
 import event10Photo from "../assets/event10-thufan-al-aqsha.jpeg";
+import event11Photo from "../assets/event11-gdg-cloud-devfest-2026.jpeg";
+import event12Photo from "../assets/event12-bandung-fair-2026.jpeg";
 import protocolApelPhoto from "../assets/protocol-apel-honorarium.jpg";
 import protocolApelVideo from "../assets/videos/protocol-apel-honorarium.mp4";
 import protocolSharingPhoto from "../assets/protocol-sharing-session-unpad.jpg";
@@ -186,6 +188,22 @@ export const gallery = [
     description:
       "Welcomed and guided attendees to event areas at Thufan Al-Aqsha on 25 October 2026, provided clear information about the event schedule and facilities, and ensured entrance and seating remained orderly throughout the event.",
     image: event10Photo,
+  },
+  {
+    id: "regist-merch-gdg-cloud-devfest-bandung",
+    title: "Registration & Merchandise Team — GDG Cloud DevFest Bandung 2026",
+    role: "Registration & Merchandise Team",
+    description:
+      "Part of the registration and merchandise team at GDG Cloud DevFest Bandung 2026, welcoming attendees at the registration desk and handling merchandise distribution.",
+    image: event11Photo,
+  },
+  {
+    id: "crowd-control-bandung-fair-2026",
+    title: "Crowd Control — Bandung Fair 2026",
+    role: "Crowd Control",
+    description:
+      "Served as crowd control volunteer at Bandung Fair 2026, keeping visitor flow orderly and guiding attendees around the venue.",
+    image: event12Photo,
   },
 ];
 

@@ -35,14 +35,14 @@ const section = (title, body) =>
 const html = `<!doctype html>
 <html><head><meta charset="utf-8"><title>CV - Aisyah Mahla Nurussalamah</title>
 <style>
-  @page { size: Letter; margin: 0.65in 0.7in 0.6in; }
+  @page { size: Letter; margin: 0.55in 0.7in 0.5in; }
   body { font-family: Calibri, Carlito, sans-serif; font-size: 10pt; color: #000; line-height: 1.3; margin: 0; }
   h1 { font-size: 18pt; text-align: center; margin: 0; line-height: 1.15; }
   .contact { text-align: center; font-size: 10pt; margin-bottom: 14px; }
   .contact a { color: #000; }
   h2 { font-size: 11pt; margin: 14px 0 6px; padding-bottom: 1px; border-bottom: 1px solid #000; text-transform: uppercase; }
   p { margin: 0; text-align: justify; }
-  .entry { margin-bottom: 8px; break-inside: avoid; }
+  .entry { margin-bottom: 7px; break-inside: avoid; }
   .row { display: flex; justify-content: space-between; font-size: 9.5pt; }
   .role { font-size: 9.5pt; }
   ul { margin: 1px 0 0; padding-left: 20px; }

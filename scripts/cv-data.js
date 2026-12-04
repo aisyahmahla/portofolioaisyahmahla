@@ -27,6 +27,23 @@ export const cvInternship = [
 // Most recent first.
 export const cvWork = [
   {
+    title: "GDG Cloud DevFest Bandung 2026",
+    role: "Registration & Merchandise Team",
+    period: "",
+    bullets: [
+      "Welcomed attendees and handled registration at the registration desk.",
+      "Managed merchandise distribution to participants.",
+    ],
+  },
+  {
+    title: "Bandung Fair 2026",
+    role: "Crowd Control",
+    period: "",
+    bullets: [
+      "Kept visitor flow orderly and guided attendees around the venue.",
+    ],
+  },
+  {
     title: "Thufan Al-Aqsha",
     role: "Usher",
     period: "25 October 2026",
